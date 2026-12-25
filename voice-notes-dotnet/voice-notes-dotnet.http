@@ -1,0 +1,38 @@
+@voice_notes_dotnet_HostAddress = http://localhost:5240
+
+POST {{voice_notes_dotnet_HostAddress}}/api/recordings
+Content-Type: application/json
+
+{
+  "title": "Standup notes"
+}
+
+###
+
+GET {{voice_notes_dotnet_HostAddress}}/api/recordings
+Accept: application/json
+
+###
+
+GET {{voice_notes_dotnet_HostAddress}}/api/recordings?title=Standup&status=Created&sortBy=Title&sortDirection=asc
+Accept: application/json
+
+###
+
+GET {{voice_notes_dotnet_HostAddress}}/api/recordings/1
+Accept: application/json
+
+###
+
+PUT {{voice_notes_dotnet_HostAddress}}/api/recordings/1
+Content-Type: application/json
+
+{
+  "title": "Standup notes updated"
+}
+
+###
+
+DELETE {{voice_notes_dotnet_HostAddress}}/api/recordings/1
+
+###
